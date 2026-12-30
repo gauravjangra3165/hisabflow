@@ -4,9 +4,13 @@ AI-powered financial management SaaS for Indian small businesses, freelancers, a
 
 HisabFlow is being developed across **8 checkpoints**. This repository is currently at **Checkpoint 1: Project Setup & Foundation**.
 
+
 ## Live Demo
 
-**Frontend:** [https://hisabflow-ebon.vercel.app](https://hisabflow-ebon.vercel.app)
+- **Frontend:** [HisabFlow](https://hisabflow-ebon.vercel.app)
+- **Backend API:** [Render Backend](https://hisabflow-backend.onrender.com)
+- **API Documentation:** [Swagger UI](https://hisabflow-backend.onrender.com/docs)
+- **Health Check:** [Backend Status](https://hisabflow-backend.onrender.com/health)
 
 ## Tech Stack
 
